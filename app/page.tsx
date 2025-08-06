@@ -1,4 +1,5 @@
 import Link from "next/link"
+import Image from "next/image"
 import { ArrowRight, Github, Linkedin, Mail } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
@@ -38,6 +39,45 @@ export default function HomePage() {
             <Link href="mailto:john@example.com" className="text-muted-foreground hover:text-primary transition-colors">
               <Mail className="w-6 h-6" />
             </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* About Section */}
+      <section id="about" className="py-20 px-4">
+        <div className="max-w-4xl mx-auto">
+          <div className="text-center mb-16">
+            <h2 className="text-3xl md:text-4xl font-bold mb-4">
+              About <span className="gradient-text">Me</span>
+            </h2>
+            <p className="text-xl text-muted-foreground">A little bit about my journey and passions.</p>
+          </div>
+          <div className="flex flex-col md:flex-row items-center gap-8 md:gap-12">
+            {/* Will be replaced with image */}
+            <div className="w-48 h-48 md:w-64 md:h-64 relative flex-shrink-0">
+              <Image
+                src="/placeholder-user.jpg"
+                alt="John Doe"
+                layout="fill"
+                objectFit="cover"
+                className="rounded-full"
+              />
+            </div>
+            <div className="text-lg text-muted-foreground space-y-4">
+              <p>
+                Hello! I'm John, a passionate full stack developer based in San Francisco. I love creating digital
+                experiences that are not only functional but also beautiful and intuitive.
+              </p>
+              <p>
+                My journey into web development started during college when I built my first website. Since then, I've
+                been fascinated by the endless possibilities of the web and have dedicated myself to mastering both
+                frontend and backend technologies.
+              </p>
+              <p>
+                When I'm not coding, you can find me exploring new hiking trails, reading about the latest tech
+                trends, or experimenting with new recipes in the kitchen.
+              </p>
+            </div>
           </div>
         </div>
       </section>
